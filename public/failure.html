@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagamento com Problema — ZapFriend</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #07080f;
+      color: #f0f0ff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #0d0f1e;
+      border: 1px solid rgba(248,113,113,0.2);
+      border-radius: 24px;
+      padding: 60px 48px;
+      text-align: center;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 0 60px rgba(248,113,113,0.1);
+      animation: pop 0.5s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    @keyframes pop { from { transform: scale(0.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .icon {
+      width: 88px; height: 88px;
+      background: rgba(248,113,113,0.1);
+      border: 2px solid rgba(248,113,113,0.3);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 40px;
+      margin: 0 auto 28px;
+    }
+    h1 { font-size: 32px; font-weight: 900; letter-spacing: -1px; margin-bottom: 12px; }
+    .status { color: #f87171; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 16px; }
+    p { color: #8a8db0; line-height: 1.7; margin-bottom: 32px; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    a {
+      display: inline-block;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    a.primary {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: white;
+      box-shadow: 0 8px 30px rgba(99,102,241,0.3);
+    }
+    a.primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(99,102,241,0.5); }
+    a.secondary {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #8a8db0;
+    }
+    a.secondary:hover { background: rgba(255,255,255,0.1); color: #f0f0ff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">❌</div>
+    <div class="status">Pagamento não aprovado</div>
+    <h1>Ocorreu um problema</h1>
+    <p>Não conseguimos processar seu pagamento. Isso pode acontecer por dados incorretos ou limite do cartão. Tente novamente com outro método de pagamento.</p>
+    <div class="actions">
+      <a href="/" class="primary">Tentar novamente</a>
+      <a href="mailto:suporte@zapfriend.com" class="secondary">Contatar suporte</a>
+    </div>
+  </div>
+</body>
+</html>
